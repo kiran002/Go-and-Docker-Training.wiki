@@ -1,5 +1,5 @@
 Welcome to the Go-and-Docker-Training wiki!
-
+```
 package main
 
 import "context"
@@ -21,3 +21,4 @@ func main() {
 		}
 	}
 }
+```
