@@ -1,6 +1,6 @@
 Welcome to the Go-and-Docker-Training wiki!
 
-`package main
+package main
 
 import "context"
 import "github.com/google/go-github/github"
@@ -21,4 +21,3 @@ func main() {
 		}
 	}
 }
-`
